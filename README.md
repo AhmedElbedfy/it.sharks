@@ -1,31 +1,81 @@
-# IT Sharks Community Project
-Welcome to the GitHub repository for the IT Sharks community!
+<p align="center">
+  <img src="images/logo.png" alt="IT Sharks logo" width="120">
+</p>
 
-This repository serves as a central place for the code, assets, and documentation related to our community.
+<h1 align="center">🦈 IT Sharks Community</h1>
 
-## About IT Sharks
-IT Sharks is a vibrant community specifically for IT professionals and students in Egypt. Our goal is to create a supportive environment where members can connect, share their knowledge, seek help, and collectively grow their skills in the ever-evolving world of technology.
+<p align="center">
+  <em>"We swim into the blue 'screen' ocean of death."</em><br>
+  A community for IT professionals and students in Egypt.
+</p>
 
-Our community's spirit is captured by our slogan: "We swim into the blue ocean of death." This reflects our readiness to tackle complex IT challenges head-on, together.
+<p align="center">
+  <a href="https://ahmedelbedfy.github.io/it.sharks/"><strong>🌐 Visit the live site →</strong></a>
+</p>
 
-## What's Inside This Repository?
-Here you can find resources that support the IT Sharks community, including:
+---
 
-* Landing Page Code: The HTML, CSS, and JavaScript code for our community landing page.
+## 📌 About
 
-* Assets: Images, logos, or other graphical elements used for the community.
+**IT Sharks** brings together IT professionals and students across Egypt to connect, share knowledge, ask for help, and grow their skills together. This repository holds the community's **landing page**: a bilingual (English / العربية) static site that points members to every place the community meets.
 
-* Documentation: Rules, guidelines, or other important information about the community.
+**Live site:** https://ahmedelbedfy.github.io/it.sharks/
 
-* (Optional: Add other relevant project files if applicable)
+## 🌊 Join the community
 
-## Join the IT Sharks Community!
-Are you an IT professional or student in Egypt? Do you want to connect with peers, learn new things, and help others? Dive in and join our school!
+| Platform | What it's for | Link |
+|---|---|---|
+| 💬 WhatsApp Community | Ask questions, share knowledge, collaborate | [Join the chat](https://chat.whatsapp.com/Em5yFcQvi1fJOdkEXHMyVc) |
+| 📢 WhatsApp Channel | Updates, announcements and tech news | [Follow the channel](https://whatsapp.com/channel/0029Vb5p2ZWBfxoFHuDi7506) |
+| 📘 Facebook Group | Community posts and discussions | [facebook.com/groups/it.sharks](https://www.facebook.com/groups/it.sharks) |
+| 🎮 Discord Server | Real-time chat | [Join Discord](https://discord.gg/fEx7JWyGPT) |
 
-* Connect on Facebook: [Link](https://www.facebook.com/groups/it.sharks)
+## ✨ Site features
 
-* Join our Discord Server: [Link](https://discord.com/invite/fEx7JWyGPT)
+- **Bilingual:** one-click switch between English and Arabic, with full right-to-left layout for Arabic.
+- **Responsive:** works on phones, tablets and desktops.
+- **Light and dark:** follows the visitor's system color scheme.
+- **Accessible:** keyboard navigation, focus states, ARIA labels and reduced-motion support.
+- **No build step:** plain HTML, CSS and JavaScript, with no frameworks or dependencies.
 
-We look forward to swimming with you!
+## 🗂️ Project structure
 
-© 2025 IT Sharks Community. All rights reserved.
+```text
+it.sharks/
+├── index.html     # Page markup, with data-en / data-ar text for both languages
+├── style.css      # Design tokens, layout, light/dark themes, responsive rules
+├── app.js         # Language switcher, animations, accessibility helpers
+└── images/        # Logo and favicon
+    ├── logo.png
+    ├── logo2.png
+    └── logo.ico
+```
+
+## 🛠️ Run it locally
+
+The site is fully static, so any web server works:
+
+```bash
+git clone https://github.com/AhmedElbedfy/it.sharks.git
+cd it.sharks
+python3 -m http.server 8000
+# then open http://localhost:8000
+```
+
+## ✏️ Editing text
+
+Every translatable element carries both languages as attributes, and `app.js` swaps them when the language changes:
+
+```html
+<h2 data-en="Welcome to IT Sharks Egypt" data-ar="مرحباً بكم في مجتمع IT Sharks مصر">Welcome to IT Sharks Egypt</h2>
+```
+
+To change a line, edit both `data-en` and `data-ar` (and the default text inside the tag, which shows before the script runs).
+
+## 🚀 Deployment
+
+The site is published with **GitHub Pages** from the `main` branch root. Any push to `main` updates https://ahmedelbedfy.github.io/it.sharks/ within a minute or two.
+
+---
+
+<p align="center">© 2025 IT Sharks Community</p>

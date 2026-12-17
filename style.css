@@ -1783,3 +1783,9 @@ a:hover {
   font-family: "FKGroteskNeue";
   src: url("https://www.perplexity.ai/fonts/FKGroteskNeue.woff2") format("woff2");
 }
+
+/* Channels that are closed for now (WhatsApp) */
+.is-off{opacity:.55;filter:grayscale(1);cursor:not-allowed}
+.is-off:hover{transform:none;box-shadow:none}
+.is-disabled{pointer-events:none;cursor:not-allowed}
+.closed-note{text-align:center;max-width:640px;margin:0 auto 24px;color:var(--ocean-text-secondary)}

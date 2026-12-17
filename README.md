@@ -17,18 +17,20 @@
 
 ## 📌 About
 
-**IT Sharks** brings together IT professionals and students across Egypt to connect, share knowledge, ask for help, and grow their skills together. This repository holds the community's **landing page**: a bilingual (English / العربية) static site that points members to every place the community meets.
+**IT Sharks** brings together IT professionals and students across Egypt to connect, share knowledge, ask for help, and grow their skills together. This repository holds the community's **landing page**: a bilingual (English / العربية) static site that points members to the community's Discord server and Facebook group.
 
 **Live site:** https://ahmedelbedfy.github.io/it.sharks/
 
 ## 🌊 Join the community
 
-| Platform | What it's for | Link |
+| Platform | What it's for | Status |
 |---|---|---|
-| 💬 WhatsApp Community | Ask questions, share knowledge, collaborate | [Join the chat](https://chat.whatsapp.com/Em5yFcQvi1fJOdkEXHMyVc) |
-| 📢 WhatsApp Channel | Updates, announcements and tech news | [Follow the channel](https://whatsapp.com/channel/0029Vb5p2ZWBfxoFHuDi7506) |
-| 📘 Facebook Group | Community posts and discussions | [facebook.com/groups/it.sharks](https://www.facebook.com/groups/it.sharks) |
-| 🎮 Discord Server | Real-time chat | [Join Discord](https://discord.gg/fEx7JWyGPT) |
+| 🎮 Discord Server | Real-time chat, questions and help | ✅ [Join Discord](https://discord.gg/fEx7JWyGPT) |
+| 📘 Facebook Group | Community posts and discussions | ✅ [facebook.com/groups/it.sharks](https://www.facebook.com/groups/it.sharks) |
+| 📢 WhatsApp Channel | Updates and announcements | ⛔ Closed for now |
+| 💬 WhatsApp Community | Group chat | ⛔ Closed for now |
+
+> Discord and the Facebook group are the only open ways to join right now. The WhatsApp channel and community chat are closed, and the site shows them as unavailable.
 
 ## ✨ Site features
 

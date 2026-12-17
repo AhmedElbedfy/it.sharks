@@ -363,9 +363,7 @@ class PerformanceOptimizer {
         // Prefetch social media domains for faster external link loading
         const prefetchDomains = [
             'https://www.facebook.com',
-            'https://discord.gg',
-            'https://whatsapp.com',
-            'https://chat.whatsapp.com'
+            'https://discord.gg'
         ];
 
         prefetchDomains.forEach(domain => {
@@ -670,8 +668,8 @@ document.addEventListener('DOMContentLoaded', () => {
     // Add success message for successful page load
     console.log('🦈 IT Sharks Community website initialized successfully!');
     console.log('🎨 Fixed ocean-themed color palette applied');
-    console.log('📱 WhatsApp Channel: https://whatsapp.com/channel/0029Vb5p2ZWBfxoFHuDi7506');
-    console.log('💬 Community Chat: https://chat.whatsapp.com/Em5yFcQvi1fJOdkEXHMyVc');
+    console.log('🎮 Discord: https://discord.gg/fEx7JWyGPT');
+    console.log('📘 Facebook: https://www.facebook.com/groups/it.sharks');
 
     // Show welcome message with improved colors
     setTimeout(() => {

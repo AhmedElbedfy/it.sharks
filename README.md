@@ -121,4 +121,10 @@ Visits are counted with **GoatCounter**, in the same dashboard as Ahmed's other 
 - **Privacy:** no cookies and no unique IDs are stored in the visitor's browser.
 - **Bots:** GoatCounter ignores bots that say they are bots. A bot disguised as a normal browser can still be counted.
 - **Outbound calls:** `https://gc.zgo.at/count.js` (script) and `https://ahmedelbedfy.goatcounter.com/count` (count). If a Content-Security-Policy is added, allow `script-src https://gc.zgo.at` and `connect-src`/`img-src https://ahmedelbedfy.goatcounter.com`.
-- **Remove:** delete the script tag from `index.html`.
+- **Remove:** delete the GoatCounter script tag from `index.html`.
+
+Visits are also counted by **Athar**, Ahmed's own cookie-less analytics app (<https://athar.ahmed-khaled-hussain.workers.dev>, sign in to see it), under the same path. The account script tag sits right after the GoatCounter tag.
+
+- **Privacy:** no cookies, no unique IDs and no fingerprinting. The script only reads one local setting, `athar-ignore`, which stops counting in your own browser.
+- **Outbound calls:** `https://athar.ahmed-khaled-hussain.workers.dev/a.js` (script) and `https://athar.ahmed-khaled-hussain.workers.dev/count` (count). If a Content-Security-Policy is added, allow `script-src` and `connect-src https://athar.ahmed-khaled-hussain.workers.dev`.
+- **Remove:** delete the Athar script tag from `index.html`.
